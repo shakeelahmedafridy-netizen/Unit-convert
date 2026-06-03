@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter — Shakeel Ahmed</title>
+    <meta name="description" content="Professional Unit Converter for Length, Weight and Temperature by Shakeel Ahmed">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Animated Background Orbs -->
+    <div class="bg-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <div class="page-wrapper">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-infinity"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">UnitConvert</span>
+                    <span class="logo-sub">Professional</span>
+                </div>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+                <i class="fa-solid fa-moon dark-icon"></i>
+                <i class="fa-solid fa-sun light-icon"></i>
+                <span class="toggle-label dark-icon">Light Mode</span>
+                <span class="toggle-label light-icon">Dark Mode</span>
+            </button>
+        </header>
+
+        <!-- Main Card -->
+        <main class="converter-card">
+
+            <!-- Card Header -->
+            <div class="card-top">
+                <h2 class="card-title">Convert Units</h2>
+                <p class="card-subtitle">Fast, accurate & professional conversions</p>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="tabs" role="tablist">
+                <button class="tab active" data-category="length" role="tab" id="tab-length" aria-selected="true">
+                    <div class="tab-icon"><i class="fa-solid fa-ruler-horizontal"></i></div>
+                    <span>Length</span>
+                </button>
+                <button class="tab" data-category="weight" role="tab" id="tab-weight" aria-selected="false">
+                    <div class="tab-icon"><i class="fa-solid fa-weight-scale"></i></div>
+                    <span>Weight</span>
+                </button>
+                <button class="tab" data-category="temperature" role="tab" id="tab-temperature" aria-selected="false">
+                    <div class="tab-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+                    <span>Temperature</span>
+                </button>
+            </div>
+
+            <!-- Converter Body -->
+            <div class="converter-body">
+
+                <!-- From Section -->
+                <div class="field-section from-section">
+                    <label class="field-label">
+                        <i class="fa-solid fa-arrow-right-to-bracket"></i> From
+                    </label>
+                    <div class="field-box">
+                        <input type="number" id="fromValue" class="value-input" placeholder="Enter value" step="any" autocomplete="off">
+                        <div class="divider"></div>
+                        <select id="fromUnit" class="unit-select"></select>
+                    </div>
+                </div>
+
+                <!-- Swap Button -->
+                <div class="swap-row">
+                    <div class="swap-line"></div>
+                    <button class="swap-btn" id="swapBtn" aria-label="Swap units">
+                        <i class="fa-solid fa-repeat"></i>
+                    </button>
+                    <div class="swap-line"></div>
+                </div>
+
+                <!-- To Section -->
+                <div class="field-section to-section">
+                    <label class="field-label">
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i> To
+                    </label>
+                    <div class="field-box result-box">
+                        <input type="number" id="toValue" class="value-input result-input" placeholder="Result" step="any" readonly>
+                        <div class="divider"></div>
+                        <select id="toUnit" class="unit-select"></select>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Formula Banner -->
+            <div class="formula-banner" id="formulaDisplay">
+                <i class="fa-solid fa-equals"></i>
+                <span id="formulaText">Enter a value to see the conversion</span>
+            </div>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Designed &amp; Developed by <span class="dev-name">Shakeel Ahmed</span></p>
+            <span class="footer-dot">•</span>
+            <p class="footer-copy">© 2025 All Rights Reserved</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
